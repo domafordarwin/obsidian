@@ -1,0 +1,53 @@
+# =========================================
+# Obsidian Vault .gitignore
+# =========================================
+# 정책:
+#   - 팀/다른 기기와 공유할 가치가 있는 설정은 커밋 (core/community plugins, 플러그인 소스)
+#   - 기기별/개인별로 달라지는 상태는 제외 (workspace 레이아웃, 캐시, 작업/트래시)
+#   - 자세한 기준은 CLAUDE.md "주의사항 > .obsidian 폴더" 참조
+
+# --- Obsidian: 개인/기기별 상태 (공유 X) ---
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/workspaces.json
+
+# Obsidian 내부 캐시 (재생성됨)
+.obsidian/cache
+.obsidian/cache/
+.obsidian/*.cache
+
+# Obsidian 휴지통 (로컬 전용)
+.trash/
+
+# 핫 리로드 개발 플래그
+.hotreload
+
+# 플러그인별 로컬 상태 (필요시 개별적으로 풀기)
+# 예: 특정 플러그인의 data.json이 API 키·토큰을 담을 수 있으므로 주의
+# .obsidian/plugins/*/data.json
+
+# --- OS / 시스템 파일 ---
+.DS_Store
+._.DS_Store
+**/.DS_Store
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- 에디터 / IDE ---
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# --- 빌드/임시 ---
+*.tmp
+*.bak
+*.log
+
+# --- 대용량 바이너리 (Git LFS 대상) ---
+# 규모가 커지면 7. Attachments/ 는 Git LFS로 옮기는 것을 권장
+# *.pdf filter=lfs diff=lfs merge=lfs -text  <-- .gitattributes 에서 처리
